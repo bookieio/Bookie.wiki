@@ -4,13 +4,13 @@ The easiest way to start using Bookie is to use a public node. A public node is 
 From https://github.com/beniz/seeks/wiki/List-of-Web-Seeks-nodes
 -->
 
-=== Bookie.io ===
+### Bookie.io
 * currently down
 * https://bookie.io/
 * Owner: rharding AT mitechie DOT com
 * Running: UNKNOWN-VERSION
 
-=== lib3.net ===
+### lib3.net
 * currently online
 * https://lib3.net/bookie
 * Owner: UNKNOWN-OWNER
