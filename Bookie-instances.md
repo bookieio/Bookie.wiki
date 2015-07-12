@@ -1,4 +1,4 @@
-The easiest way to start using Bookie is to use a public node. A public node is an instance of Bookie which has been made available to the general public. See [http://docs.bmark.us/en/latest/hosting.html how to setup your own public web interface] to Bookie. Please Contact us if you would like us to add your public node to this list.
+The easiest way to start using Bookie is to use a public node. A public node is an instance of Bookie which has been made available to the general public. See [how to setup your own public web interface](http://docs.bmark.us/en/latest/hosting.html) to Bookie. Please Contact us if you would like us to add your public node to this list.
 
 <!---
 From https://github.com/beniz/seeks/wiki/List-of-Web-Seeks-nodes
