@@ -9,9 +9,3 @@ From https://github.com/beniz/seeks/wiki/List-of-Web-Seeks-nodes
 * https://bookie.io/
 * Owner: rharding AT mitechie DOT com
 * Running: UNKNOWN-VERSION
-
-### lib3.net
-* currently online
-* https://lib3.net/bookie
-* Owner: UNKNOWN-OWNER
-* Running: UNKNOWN-VERSION
